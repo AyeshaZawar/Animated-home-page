@@ -1,0 +1,214 @@
+dark themes
+:root {
+  /* Midnight Eclipse */
+
+    --primary-color: #212121;
+    /*/(Deep Gray)/*/
+    --secondary-color: #333333;
+    /* /(Dark Gray)/*/
+    --accent-color: #6600CC;
+    /*/(Deep Purple)/*/
+    --background-color: #000000;
+    /* /(Black)/*/
+    --font-family: Montserrat, sans-serif;
+
+  /* Dark Matter */
+
+    --primary-color: #2C3E50;
+    /*(Dark Blue-Gray)/*/
+    --secondary-color: #34495E;
+    /*(Dark Gray-Blue)/*/
+    --accent-color: #F1C40F;
+    /*/(Golden Yellow)/*/
+    --background-color: #1A1D23;
+    /*/(Very Dark Gray)/*/
+    --font-family: Montserrat, sans-serif;
+
+  /* Shadow Night */
+
+    --primary-color: #3B3F54;
+    /*/(Dark Gray-Blue)/*/
+    --secondary-color: #4C5154;
+    /*/(Dark Gray)/*/
+    --accent-color: #8E44AD;
+    /*/(Deep Plum)/*/
+    --background-color: #2C2F33;
+    /*/(Very Dark Gray)/*/
+    --font-family: Montserrat, sans-serif;
+
+  /* Cyberpunk */
+
+    --primary-color: #2F343A;
+    /*/(Dark Gray-Green)/*/
+    --secondary-color: #3F4448;
+    /*/(Dark Gray)/*/
+    --accent-color: #FF69B4;
+    /*/(Bright Pink)/*/
+    --background-color: #1A1D23;
+    /*(Very Dark Gray)/*/
+    --font-family: Montserrat, sans-serif;
+
+  /* Dark Star */
+
+    --primary-color: #1A1D23;
+    /* (Very Dark Gray)*/
+    --secondary-color: #2C3E50;
+    /*(Dark Blue-Gray)*/
+    --accent-color: #FFD700;
+    /*(Golden Yellow)*/
+    --background-color: #000000;
+    /*(Black)*/
+    --font-family: Montserrat, sans-serif;
+
+  /* Nebula *3/ 
+
+    --primary-color: #3B3F54;
+    /*(Dark Gray-Blue)/*/
+    --secondary-color: #4C5154;
+    /*(Dark Gray)/*/
+    --accent-color: #8E44AD;
+    /*(Deep Plum)/*/
+    --background-color: #2C2F33;
+    /*(Very Dark Gray)/*/
+    --font-family: Montserrat, sans-serif;
+
+    Darker Shade: #1e0b0f
+    (A more muted version of the primary color).
+    Accent 1 (Blue Hue): #2d3e50 
+    (A common dark theme accent color).
+    Accent 2 (Neutral Gray): #4a4a4a
+    (Neutral and versatile for dark themes).
+    Text Color (Off White): #f2f2f2 
+    (Provides high contrast for readability).
+
+
+   /* --primary-color: #1f1f1f ; */
+    --primary-color:#000000 ;
+    /* (Very Dark Gray)*/
+    --secondary-color: #1A1D23  ;
+    /*/(Dark Gray-Green)/*/
+    --accent-color:  #33131a  ;
+    /*/(Bright Pink)/*/
+    --background-color: rgb(20, 20, 20);
+    /*(Very Dark Gray)/*/
+    --text-color:rgb(255, 255, 255);
+    --font-family: Montserrat, sans-serif;
+}
+
+ light Themes 
+:root {
+  /*colorfull *2/
+     --primary-color: #3498db;
+    /* Bright Blue */
+    --secondary-color: #f7f7f7;
+    /* Light Gray */
+    --accent-color: #f1c40f;
+    /* Golden Yellow */
+    --background-color: #ffffff;
+    /* White */
+    --text-color: #333333;
+    /* Dark Gray */
+    --font-family: Open Sans, sans-serif;
+
+    --primary-color: #8BC34A; /* Light Green */
+    --secondary-color: #F7F7F7; /*/ Light Gray */
+    --accent-color: #FFC107; /*/ Orange /*/
+    --background-color: #FFFFFF; /* White /*/
+    --text-color: #333333; /*/ Dark Gray */
+    --font-family: Lato, sans-serif;
+  
+  Skyward
+
+    --primary-color: #87CEEB; /* Light Blue */
+    --secondary-color: #F2F2F2; /*/ Light Gray */
+    --accent-color: #4CAF50; /*/ Green*/
+    --background-color: #FFFFFF; /*/ White */
+    --text-color: #333333; /*/Dark Gray */
+    --font-family: Open Sans, sans-serif;
+    
+  Bloom
+
+    --primary-color:rgb(151, 79, 91); /* Pastel Pink */
+    --secondary-color:rgb(0, 132, 84); /* Light Gray */
+    --accent-color:rgb(95, 47, 71); /*  Bright Pink */
+    --background-color: #FFFFFF; /*  White */
+    --text-color:rgb(39, 39, 39); /* Dark Gray */
+    --font-family: Montserrat, sans-serif;
+   }
+
+  INTERESTING ONEEE
+    --primary-color: #003135; 
+    --secondary-color: #024950; 
+    --accent-color: #964734; 
+    --background-color: #0FA4AF; 
+    --text-color: #AFDDE5; 
+
+  BLUEEEEEE THEMMMMEEEE
+    
+    --primary-color: #3D52A0; 
+    --secondary-color: #7091E6; 
+    --accent-color: #8697C4; 
+    --background-color: #ADBBDA; 
+    --text-color: #EDE8F5; 
+
+DARK THEME WTH GREEN{
+
+  Cosmic Artistry
+
+    
+     --primary-color: #212A31; 
+     --secondary-color: #2E3944; 
+     --accent-color: #124E66; 
+     --background-color: #748D92; 
+     --text-color: #D3D9D4; 
+
+  DARK THEME WTH GREEN
+     Striking and Simple
+    
+     --primary-color: #0B0C10; 
+     --secondary-color: #1F2833; 
+     --accent-color: #C5C6C7; 
+     --background-color: #66FCF1; 
+     --text-color: #45A29E; 
+
+  Red and Lively
+    
+    --primary-color: #5D001E; 
+    --secondary-color: #E3E2DF; 
+    --accent-color: #E3AFBC; 
+    --background-color: #9A1750; 
+    --text-color: #EE4C7C; 
+
+  some color are here 
+    
+    --primary-color: #3D52A0; 
+    --secondary-color: #7091E6; 
+    --accent-color: #8697C4; 
+    --background-color: #ADBBDA; 
+    --text-color: #EDE8F5; 
+
+  some color are here 
+    
+    --primary-color: #3D52A0; 
+    --secondary-color: #7091E6; 
+    --accent-color: #8697C4; 
+    --background-color: #ADBBDA; 
+    --text-color: #EDE8F5; 
+    }
+
+}
+fontsss
+  { 
+    /* --font-family: 'Lato', sans-serif;   */
+    /* --font-family: 'gilroy', sans-serif; */
+    /* --font-family: 'roboto', sans-serif; */
+    'Franklin Gothic Medium'
+    'Gill Sans MT'
+    'Trebuchet MS'
+    'Arial Narrow'
+    Verdana,
+}
+
+
+para;;;;;
+"Welcome to CarZone, your ultimate destination for all things automotive. Whether you're a car enthusiast, a first-time buyer, or simply looking for a car
